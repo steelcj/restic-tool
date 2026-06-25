@@ -1,0 +1,4 @@
+#!/bin/sh
+# restic — rendered by install-restic.py; do not edit by hand
+RESTIC_BIN="$HOME/bin/restic-tool/__RESTIC_VERSION__/restic"
+exec "$RESTIC_BIN" "$@"
